@@ -1,0 +1,2 @@
+﻿total_sessions,multi_copy_sessions_raw,multi_title_sessions_unique,multi_title_pct,dup_copy_single_title_sessions,unique_items_encoded,frequent_itemsets_count,global_rules_count,global_min_count,global_min_support,global_min_confidence,global_max_lift,global_min_lift_found,prodi_rules_count,prodi_with_rules_count,prodi_min_sessions,prodi_min_count
+12304,5331,4973,40.42,358,3123,482,39,10,0.000813,0.1,769.0,8.5,299,13,20,3

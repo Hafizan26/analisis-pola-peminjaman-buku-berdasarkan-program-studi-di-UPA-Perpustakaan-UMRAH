@@ -1,0 +1,5 @@
+﻿klaster,urutan,label,jumlah_prodi,total_transaksi_sum,pangsa_transaksi_persen,total_transaksi,jumlah_peminjam,jumlah_judul_unik,rata_durasi_hari,rata_buku_per_peminjam,keberagaman_koleksi,log_transaksi
+2,1,Klaster 1: Sangat Aktif,5,16068,83.09,3213.6,392.4,642.4,7.167601096856669,7.855999999999999,0.23163999999999998,7.904630621627947
+0,2,Klaster 2: Aktif Menengah,10,2976,15.39,297.6,73.0,162.8,7.171658313750716,4.116,0.5767800000000001,5.532914231463294
+1,3,Klaster 3: Rendah / Berkembang,10,240,1.24,24.0,11.1,17.5,7.2270033361134285,2.1229999999999998,0.77795,2.753365727745006
+3,4,Klaster 4: Rendah (Durasi Panjang),3,54,0.28,18.0,9.0,14.0,8.744444444444444,2.3333333333333335,0.7694333333333333,2.8870978451299982

@@ -1,0 +1,300 @@
+﻿jurusan,antecedents_str,consequents_str,co_occurrence_count,total_sessions,support,confidence,lift
+Administrasi Publik,ILMU POLITIK,Pengantar politik sebuah telaah empirik dan ilmiah,5,222,0.02252252252252252,1.0,37.0
+Administrasi Publik,Pengantar ilmu politik,Pengantar politik sebuah telaah empirik dan ilmiah,3,222,0.013513513513513514,1.0,37.0
+Administrasi Publik,Pengantar politik sebuah telaah empirik dan ilmiah,ILMU POLITIK,5,222,0.02252252252252252,0.8333333333333333,37.0
+Administrasi Publik,Pengantar politik sebuah telaah empirik dan ilmiah,Pengantar ilmu politik,3,222,0.013513513513513514,0.5,37.0
+Administrasi Publik,Pengantar sosiologi,Hukum administrasi | Hukum administrasi negara,3,222,0.013513513513513514,0.37500000000000006,27.750000000000004
+Administrasi Publik,Hukum administrasi | Hukum administrasi negara,Pengantar sosiologi,3,222,0.013513513513513514,1.0,27.75
+Administrasi Publik,Pengantar sosiologi,Hukum administrasi,3,222,0.013513513513513514,0.37500000000000006,13.875000000000002
+Administrasi Publik,Hukum administrasi negara | Pengantar sosiologi,Hukum administrasi,3,222,0.013513513513513514,0.37500000000000006,13.875000000000002
+Administrasi Publik,Hukum administrasi negara,Hukum administrasi | Pengantar sosiologi,3,222,0.013513513513513514,0.18750000000000003,13.875000000000002
+Administrasi Publik,Pengantar sosiologi,Hukum administrasi negara,8,222,0.036036036036036036,1.0,13.875
+Administrasi Publik,Hukum administrasi | Pengantar sosiologi,Hukum administrasi negara,3,222,0.013513513513513514,1.0,13.875
+Administrasi Publik,Hukum administrasi,Pengantar sosiologi,3,222,0.013513513513513514,0.5,13.875
+Administrasi Publik,Hukum administrasi negara,Pengantar sosiologi,8,222,0.036036036036036036,0.5,13.875
+Administrasi Publik,Hukum administrasi,Hukum administrasi negara | Pengantar sosiologi,3,222,0.013513513513513514,0.5,13.875
+Administrasi Publik,Hukum administrasi negara,Hukum administrasi,3,222,0.013513513513513514,0.18750000000000003,6.937500000000001
+Administrasi Publik,Hukum administrasi,Hukum administrasi negara,3,222,0.013513513513513514,0.5,6.9375
+Akuntansi,"Teori, konsep dan aplikasi Akuntansi sektor publik",Akuntansi sektor publik,24,4151,0.005781739339918092,0.5853658536585364,5.5858704793944485
+Akuntansi,AKUNTANSI SEKTOR PUBLIK: Suatu Pengantar,Akuntansi sektor publik,19,4151,0.00457721031076849,0.36538461538461536,3.4866931918656054
+Akuntansi,Akuntansi sektor publik organisasi non laba EDISI 2,Akuntansi sektor publik,27,4151,0.006504456757407854,0.3068181818181818,2.9278213166144202
+Ilmu Hukum,Hukum Acara Pidana Indonesia | Hukum agraria,Hukum acara perdata dengan pemahaman hukum materiil,4,1118,0.0035778175313059034,0.8,178.88000000000002
+Ilmu Hukum,Hukum acara perdata dengan pemahaman hukum materiil,Hukum Acara Pidana Indonesia | Hukum agraria,4,1118,0.0035778175313059034,0.8,178.88000000000002
+Ilmu Hukum,Himpunan Undang-Undang Hak Kekayaan Intelektual,Hukum agraria kajian komprehensif | Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.8333333333333334,133.0952380952381
+Ilmu Hukum,Hukum agraria kajian komprehensif | Pengantar hukum pajak - Edisi terbaru,Himpunan Undang-Undang Hak Kekayaan Intelektual,5,1118,0.004472271914132379,0.7142857142857142,133.09523809523807
+Ilmu Hukum,Hak-Hak Atas Tanah | Hukum acara perdata teori dan praktik,Pengantar Hukum Pajak Edisi Revisi,4,1118,0.0035778175313059034,1.0,101.63636363636364
+Ilmu Hukum,Pengantar Hukum Pajak Edisi Revisi,Hak-Hak Atas Tanah | Hukum acara perdata teori dan praktik,4,1118,0.0035778175313059034,0.36363636363636365,101.63636363636364
+Ilmu Hukum,Hukum acara perdata teori dan praktik | Pengantar Hukum Pajak Edisi Revisi,Hak-Hak Atas Tanah,4,1118,0.0035778175313059034,0.8,99.37777777777778
+Ilmu Hukum,Hukum Acara Pidana Indonesia | Hukum agraria Indonesia Jilid I,Hukum acara perdata indonesia,4,1118,0.0035778175313059034,0.8,99.37777777777778
+Ilmu Hukum,Hak-Hak Atas Tanah,Hukum acara perdata teori dan praktik | Pengantar Hukum Pajak Edisi Revisi,4,1118,0.0035778175313059034,0.44444444444444436,99.37777777777777
+Ilmu Hukum,Hukum acara perdata indonesia,Hukum Acara Pidana Indonesia | Hukum agraria Indonesia Jilid I,4,1118,0.0035778175313059034,0.44444444444444436,99.37777777777777
+Ilmu Hukum,Hak-Hak Atas Tanah | Pengantar Hukum Pajak Edisi Revisi,Hukum acara perdata teori dan praktik,4,1118,0.0035778175313059034,1.0,93.16666666666667
+Ilmu Hukum,Hukum acara perdata teori dan praktik,Hak-Hak Atas Tanah | Pengantar Hukum Pajak Edisi Revisi,4,1118,0.0035778175313059034,0.33333333333333337,93.16666666666667
+Ilmu Hukum,"Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis | Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",Menguak Teori Hukum dan Teori Peradilan,10,1118,0.008944543828264758,1.0,69.875
+Ilmu Hukum,Menguak Teori Hukum dan Teori Peradilan,"Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis | Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",10,1118,0.008944543828264758,0.625,69.875
+Ilmu Hukum,Himpunan Undang-Undang Hak Kekayaan Intelektual,Hukum agraria kajian komprehensif,5,1118,0.004472271914132379,0.8333333333333334,66.54761904761905
+Ilmu Hukum,Himpunan Undang-Undang Hak Kekayaan Intelektual | Pengantar hukum pajak - Edisi terbaru,Hukum agraria kajian komprehensif,5,1118,0.004472271914132379,0.8333333333333334,66.54761904761905
+Ilmu Hukum,Hukum agraria kajian komprehensif,Himpunan Undang-Undang Hak Kekayaan Intelektual,5,1118,0.004472271914132379,0.3571428571428571,66.54761904761904
+Ilmu Hukum,Hukum agraria kajian komprehensif,Himpunan Undang-Undang Hak Kekayaan Intelektual | Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.3571428571428571,66.54761904761904
+Ilmu Hukum,Menguak Teori Hukum dan Teori Peradilan,"Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",16,1118,0.014311270125223614,1.0,65.76470588235294
+Ilmu Hukum,Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis | Menguak Teori Hukum dan Teori Peradilan,"Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",10,1118,0.008944543828264758,1.0,65.76470588235294
+Ilmu Hukum,"Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",Menguak Teori Hukum dan Teori Peradilan,16,1118,0.014311270125223614,0.9411764705882353,65.76470588235294
+Ilmu Hukum,"Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis | Menguak Teori Hukum dan Teori Peradilan,10,1118,0.008944543828264758,0.588235294117647,65.76470588235293
+Ilmu Hukum,Hukum laut internasional | PENGANTAR HUKUM DAGANG,HUKUM INTERNASIONAL,4,1118,0.0035778175313059034,0.8,59.62666666666667
+Ilmu Hukum,HUKUM INTERNASIONAL,Hukum laut internasional | PENGANTAR HUKUM DAGANG,4,1118,0.0035778175313059034,0.26666666666666666,59.626666666666665
+Ilmu Hukum,Hukum acara perdata dengan pemahaman hukum materiil | Hukum agraria,Hukum Acara Pidana Indonesia,4,1118,0.0035778175313059034,1.0,53.238095238095234
+Ilmu Hukum,Hukum acara perdata indonesia | Hukum agraria Indonesia Jilid I,Hukum Acara Pidana Indonesia,4,1118,0.0035778175313059034,1.0,53.238095238095234
+Ilmu Hukum,Hukum Acara Pidana Indonesia,Hukum acara perdata dengan pemahaman hukum materiil | Hukum agraria,4,1118,0.0035778175313059034,0.19047619047619047,53.238095238095234
+Ilmu Hukum,Hukum Acara Pidana Indonesia,Hukum acara perdata indonesia | Hukum agraria Indonesia Jilid I,4,1118,0.0035778175313059034,0.19047619047619047,53.238095238095234
+Ilmu Hukum,Hukum acara perdata teori dan praktik | Pengantar hukum pajak - Edisi terbaru,Hukum agraria indonesia,5,1118,0.004472271914132379,1.0,50.81818181818182
+Ilmu Hukum,KUHP & KUHAP Undang-Undang Republik Indonesia Nomor 1 Tahun 2023 | Pengantar hukum pajak - Edisi terbaru,Hukum agraria indonesia,5,1118,0.004472271914132379,1.0,50.81818181818182
+Ilmu Hukum,Hukum agraria indonesia,Hukum acara perdata teori dan praktik | Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.22727272727272724,50.81818181818181
+Ilmu Hukum,Hukum agraria indonesia,KUHP & KUHAP Undang-Undang Republik Indonesia Nomor 1 Tahun 2023 | Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.22727272727272724,50.81818181818181
+Ilmu Hukum,Hukum Acara Pidana Indonesia | Hukum acara perdata indonesia,Hukum agraria Indonesia Jilid I,4,1118,0.0035778175313059034,0.8,47.07368421052632
+Ilmu Hukum,Hukum agraria Indonesia Jilid I,Hukum Acara Pidana Indonesia | Hukum acara perdata indonesia,4,1118,0.0035778175313059034,0.21052631578947367,47.07368421052632
+Ilmu Hukum,Menguak Teori Hukum dan Teori Peradilan,Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis,10,1118,0.008944543828264758,0.625,46.583333333333336
+Ilmu Hukum,KUHP & KUHAP Undang-Undang Republik Indonesia Nomor 1 Tahun 2023,Hukum agraria indonesia | Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.625,46.583333333333336
+Ilmu Hukum,"Menguak Teori Hukum dan Teori Peradilan | Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis,10,1118,0.008944543828264758,0.625,46.583333333333336
+Ilmu Hukum,Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis,Menguak Teori Hukum dan Teori Peradilan,10,1118,0.008944543828264758,0.6666666666666666,46.58333333333333
+Ilmu Hukum,Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis,"Menguak Teori Hukum dan Teori Peradilan | Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",10,1118,0.008944543828264758,0.6666666666666666,46.58333333333333
+Ilmu Hukum,Hukum agraria indonesia | Pengantar hukum pajak - Edisi terbaru,KUHP & KUHAP Undang-Undang Republik Indonesia Nomor 1 Tahun 2023,5,1118,0.004472271914132379,0.3333333333333333,46.58333333333333
+Ilmu Hukum,Pengantar Hukum Pajak Edisi Revisi,Hak-Hak Atas Tanah,4,1118,0.0035778175313059034,0.36363636363636365,45.17171717171717
+Ilmu Hukum,Hak-Hak Atas Tanah,Pengantar Hukum Pajak Edisi Revisi,4,1118,0.0035778175313059034,0.44444444444444436,45.17171717171716
+Ilmu Hukum,HUKUM INTERNASIONAL | PENGANTAR HUKUM DAGANG,Hukum laut internasional,4,1118,0.0035778175313059034,1.0,44.72
+Ilmu Hukum,Hukum laut internasional,HUKUM INTERNASIONAL | PENGANTAR HUKUM DAGANG,4,1118,0.0035778175313059034,0.16,44.72
+Ilmu Hukum,Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis,"Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",10,1118,0.008944543828264758,0.6666666666666666,43.843137254901954
+Ilmu Hukum,"Peraturan Daerah Responsif : Fondasi Teori, Metode, dan Teknik Pembentukan",Konstruksi pembentukan peraturan daerah dalam tatanan negara hukum yang demokratis,10,1118,0.008944543828264758,0.588235294117647,43.843137254901954
+Ilmu Hukum,Hukum acara perdata dengan pemahaman hukum materiil,Hukum Acara Pidana Indonesia,4,1118,0.0035778175313059034,0.8,42.59047619047619
+Ilmu Hukum,Hukum Acara Pidana Indonesia,Hukum acara perdata dengan pemahaman hukum materiil,4,1118,0.0035778175313059034,0.19047619047619047,42.59047619047619
+Ilmu Hukum,Hukum acara pidana | Pengantar hukum pajak - Edisi terbaru,Hukum agraria indonesia,5,1118,0.004472271914132379,0.8333333333333334,42.34848484848485
+Ilmu Hukum,Hukum acara perdata teori dan praktik,Pengantar Hukum Pajak Edisi Revisi,5,1118,0.004472271914132379,0.4166666666666667,42.34848484848485
+Ilmu Hukum,Pengantar Hukum Pajak Edisi Revisi,Hukum acara perdata teori dan praktik,5,1118,0.004472271914132379,0.4545454545454545,42.348484848484844
+Ilmu Hukum,Hukum agraria indonesia,Hukum acara pidana | Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.22727272727272724,42.348484848484844
+Ilmu Hukum,Hukum acara perdata teori dan praktik,Hak-Hak Atas Tanah,4,1118,0.0035778175313059034,0.33333333333333337,41.40740740740741
+Ilmu Hukum,Hak-Hak Atas Tanah,Hukum acara perdata teori dan praktik,4,1118,0.0035778175313059034,0.44444444444444436,41.407407407407405
+Ilmu Hukum,HUKUM INTERNASIONAL | Hukum laut internasional,PENGANTAR HUKUM DAGANG,4,1118,0.0035778175313059034,0.5,34.9375
+Ilmu Hukum,PENGANTAR HUKUM DAGANG,HUKUM INTERNASIONAL | Hukum laut internasional,4,1118,0.0035778175313059034,0.25,34.9375
+Ilmu Hukum,KUHP & KUHAP Undang-Undang Republik Indonesia Nomor 1 Tahun 2023,Hukum agraria indonesia,5,1118,0.004472271914132379,0.625,31.761363636363637
+Ilmu Hukum,Hukum agraria indonesia,KUHP & KUHAP Undang-Undang Republik Indonesia Nomor 1 Tahun 2023,5,1118,0.004472271914132379,0.22727272727272724,31.76136363636363
+Ilmu Hukum,Hukum acara perdata teori dan praktik,Hukum agraria indonesia | Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.4166666666666667,31.055555555555557
+Ilmu Hukum,Hukum agraria indonesia | Pengantar hukum pajak - Edisi terbaru,Hukum acara perdata teori dan praktik,5,1118,0.004472271914132379,0.3333333333333333,31.055555555555557
+Ilmu Hukum,Hukum Acara Pidana Indonesia | Hukum acara perdata dengan pemahaman hukum materiil,Hukum agraria,4,1118,0.0035778175313059034,1.0,31.055555555555554
+Ilmu Hukum,Himpunan Undang-Undang Hak Kekayaan Intelektual,Pengantar hukum pajak - Edisi terbaru,6,1118,0.005366726296958855,1.0,30.216216216216214
+Ilmu Hukum,Himpunan Undang-Undang Hak Kekayaan Intelektual | Hukum agraria kajian komprehensif,Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,1.0,30.216216216216214
+Ilmu Hukum,Hukum acara perdata teori dan praktik | Hukum agraria indonesia,Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,1.0,30.216216216216214
+Ilmu Hukum,Hukum acara pidana | Hukum agraria indonesia,Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,1.0,30.216216216216214
+Ilmu Hukum,Hukum agraria indonesia | KUHP & KUHAP Undang-Undang Republik Indonesia Nomor 1 Tahun 2023,Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,1.0,30.216216216216214
+Ilmu Hukum,Pengantar hukum pajak - Edisi terbaru,Himpunan Undang-Undang Hak Kekayaan Intelektual,6,1118,0.005366726296958855,0.16216216216216214,30.216216216216214
+Ilmu Hukum,Hukum acara perdata indonesia,Hukum Acara Pidana Indonesia,5,1118,0.004472271914132379,0.5555555555555555,29.57671957671957
+Ilmu Hukum,Hukum Acara Pidana Indonesia,Hukum acara perdata indonesia,5,1118,0.004472271914132379,0.23809523809523805,29.57671957671957
+Ilmu Hukum,Ilmu perundang-undangan,Metode penyusunan peraturan perundang-undangan,4,1118,0.0035778175313059034,0.33333333333333337,28.66666666666667
+Ilmu Hukum,Metode penyusunan peraturan perundang-undangan,Ilmu perundang-undangan,4,1118,0.0035778175313059034,0.3076923076923077,28.66666666666667
+Ilmu Hukum,Hukum agraria Indonesia dalam perspektif sejarah,Pengantar ilmu hukum pajak,4,1118,0.0035778175313059034,0.5714285714285714,27.77639751552795
+Ilmu Hukum,Pengantar ilmu hukum pajak,Hukum agraria Indonesia dalam perspektif sejarah,4,1118,0.0035778175313059034,0.17391304347826086,27.776397515527947
+Ilmu Hukum,Hukum agraria Indonesia Jilid I,Hukum acara perdata indonesia,4,1118,0.0035778175313059034,0.21052631578947367,26.152046783625728
+Ilmu Hukum,Hukum acara perdata indonesia,Hukum agraria Indonesia Jilid I,4,1118,0.0035778175313059034,0.44444444444444436,26.152046783625725
+Ilmu Hukum,Hukum acara perdata dengan pemahaman hukum materiil,Hukum agraria,4,1118,0.0035778175313059034,0.8,24.844444444444445
+Ilmu Hukum,Hukum laut internasional,HUKUM INTERNASIONAL,8,1118,0.007155635062611807,0.32,23.85066666666667
+Ilmu Hukum,HUKUM INTERNASIONAL,Hukum laut internasional,8,1118,0.007155635062611807,0.5333333333333333,23.850666666666665
+Ilmu Hukum,Hukum acara perdata teori dan praktik,Hukum agraria indonesia,5,1118,0.004472271914132379,0.4166666666666667,21.174242424242426
+Ilmu Hukum,Hukum agraria indonesia,Hukum acara perdata teori dan praktik,5,1118,0.004472271914132379,0.22727272727272724,21.174242424242422
+Ilmu Hukum,Hukum agraria indonesia,Pengantar hukum pajak - Edisi terbaru,15,1118,0.013416815742397137,0.6818181818181818,20.6019656019656
+Ilmu Hukum,Pengantar hukum pajak - Edisi terbaru,Hukum agraria indonesia,15,1118,0.013416815742397137,0.4054054054054054,20.6019656019656
+Ilmu Hukum,KUHD (Kitab Undang-Undang Hukum Dagang),Hukum laut Internasional dan pengaturannya di Indonesia,13,1118,0.011627906976744186,0.5652173913043478,19.747282608695652
+Ilmu Hukum,Hukum laut Internasional dan pengaturannya di Indonesia,KUHD (Kitab Undang-Undang Hukum Dagang),13,1118,0.011627906976744186,0.40625,19.747282608695652
+Ilmu Hukum,KUHP & KUHAP Undang-Undang Republik Indonesia Nomor 1 Tahun 2023,Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.625,18.885135135135133
+Ilmu Hukum,HUKUM INTERNASIONAL,PENGANTAR HUKUM DAGANG,4,1118,0.0035778175313059034,0.26666666666666666,18.633333333333333
+Ilmu Hukum,PENGANTAR HUKUM DAGANG,HUKUM INTERNASIONAL,4,1118,0.0035778175313059034,0.25,18.633333333333333
+Ilmu Hukum,Hukum Internasional Kontemporer,Hukum laut Internasional dan pengaturannya di Indonesia,4,1118,0.0035778175313059034,0.5,17.46875
+Ilmu Hukum,Landas kontinen dalam hukum laut internasional,Hukum dagang,4,1118,0.0035778175313059034,0.5,17.46875
+Ilmu Hukum,Hukum agraria indonesia | Pengantar hukum pajak - Edisi terbaru,Hukum acara pidana,5,1118,0.004472271914132379,0.3333333333333333,16.939393939393938
+Ilmu Hukum,Hukum acara pidana,Hukum agraria indonesia | Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.22727272727272724,16.939393939393938
+Ilmu Hukum,Pengantar hukum pajak - Edisi terbaru,Hukum agraria kajian komprehensif,7,1118,0.006261180679785331,0.1891891891891892,15.108108108108109
+Ilmu Hukum,Hukum agraria kajian komprehensif,Pengantar hukum pajak - Edisi terbaru,7,1118,0.006261180679785331,0.5,15.108108108108107
+Ilmu Hukum,Hukum agraria Indonesia Jilid I,Hukum Acara Pidana Indonesia,5,1118,0.004472271914132379,0.2631578947368421,14.01002506265664
+Ilmu Hukum,Hukum Acara Pidana Indonesia,Hukum agraria Indonesia Jilid I,5,1118,0.004472271914132379,0.23809523809523805,14.01002506265664
+Ilmu Hukum,PENGANTAR HUKUM DAGANG,Hukum laut internasional,5,1118,0.004472271914132379,0.3125,13.975
+Ilmu Hukum,Hukum laut internasional,PENGANTAR HUKUM DAGANG,5,1118,0.004472271914132379,0.19999999999999998,13.975
+Ilmu Hukum,Pengantar Ilmu Hukum Ed. Revisi,Pengantar ilmu hukum,4,1118,0.0035778175313059034,0.5,13.0
+Ilmu Hukum,Hukum acara perdata teori dan praktik,Pengantar hukum pajak - Edisi terbaru,5,1118,0.004472271914132379,0.4166666666666667,12.59009009009009
+Ilmu Hukum,Hukum agraria indonesia,Hukum acara pidana,5,1118,0.004472271914132379,0.22727272727272724,11.549586776859503
+Ilmu Hukum,Hukum acara pidana,Hukum agraria indonesia,5,1118,0.004472271914132379,0.22727272727272724,11.549586776859503
+Ilmu Hukum,Pengantar Hukum Indonesia,Pengantar ilmu hukum,5,1118,0.004472271914132379,0.4166666666666667,10.833333333333334
+Ilmu Hukum,PENGANTAR HUKUM INDONESIA (PHI),Pengantar ilmu hukum,4,1118,0.0035778175313059034,0.36363636363636365,9.454545454545455
+Ilmu Hukum,Hukum agraria indonesia,Pengantar ilmu hukum pajak,4,1118,0.0035778175313059034,0.18181818181818182,8.837944664031621
+Ilmu Hukum,Pengantar ilmu hukum pajak,Hukum agraria indonesia,4,1118,0.0035778175313059034,0.17391304347826086,8.83794466403162
+Ilmu Hukum,Hukum acara pidana,Pengantar hukum pajak - Edisi terbaru,6,1118,0.005366726296958855,0.2727272727272727,8.240786240786239
+Ilmu Hukum,Pengantar hukum pajak - Edisi terbaru,Hukum acara pidana,6,1118,0.005366726296958855,0.16216216216216214,8.240786240786239
+Ilmu Hukum,Pengantar hukum pajak - Edisi terbaru,Hukum Pajak,10,1118,0.008944543828264758,0.27027027027027023,7.747747747747747
+Ilmu Hukum,Hukum Pajak,Pengantar hukum pajak - Edisi terbaru,10,1118,0.008944543828264758,0.2564102564102564,7.747747747747747
+Ilmu Hukum,Hukum Acara Pidana Indonesia,Hukum agraria,5,1118,0.004472271914132379,0.23809523809523805,7.394179894179892
+Ilmu Pemerintahan,Strategic managament manajemen strategis konsep buku 1,MANAJEMEN STRATEGIK,3,183,0.01639344262295082,1.0,61.0
+Ilmu Pemerintahan,MANAJEMEN STRATEGIK,Strategic managament manajemen strategis konsep buku 1,3,183,0.01639344262295082,1.0,61.0
+Kewirausahaan,Business communication buku 1,Business comunication buku 2,4,67,0.05970149253731343,0.8,8.933333333333334
+Kewirausahaan,Business comunication buku 2,Business communication buku 1,4,67,0.05970149253731343,0.6666666666666666,8.933333333333334
+Manajemen,Model kepemimpinan & sistem pengambilan keputusan,Manajemen resiko,9,2730,0.0032967032967032967,0.6923076923076922,37.05882352941176
+Manajemen,Manajemen resiko,Model kepemimpinan & sistem pengambilan keputusan,9,2730,0.0032967032967032967,0.17647058823529413,37.05882352941176
+Manajemen,Manajemen resiko,KEPEMIMPINAN DALAM MANAJEMEN,9,2730,0.0032967032967032967,0.17647058823529413,10.250312891113893
+Manajemen,KEPEMIMPINAN DALAM MANAJEMEN,Manajemen resiko,9,2730,0.0032967032967032967,0.19148936170212763,10.250312891113891
+Matematika,Aljabar Linear Elementer | Matematika diskrit dan aplikasinya pada komputer,Kalkulus jilid 2,3,657,0.0045662100456621,1.0,82.125
+Matematika,Kalkulus jilid 2,Aljabar Linear Elementer | Matematika diskrit dan aplikasinya pada komputer,3,657,0.0045662100456621,0.375,82.125
+Matematika,Metodologi Penelitian Sosial,Matematika keuangan,3,657,0.0045662100456621,1.0,43.800000000000004
+Matematika,Aljabar Linear Elementer | Kalkulus jilid 2,Matematika diskrit dan aplikasinya pada komputer,3,657,0.0045662100456621,1.0,43.800000000000004
+Matematika,Matematika keuangan,Metodologi Penelitian Sosial,3,657,0.0045662100456621,0.2,43.800000000000004
+Matematika,Matematika diskrit dan aplikasinya pada komputer,Aljabar Linear Elementer | Kalkulus jilid 2,3,657,0.0045662100456621,0.2,43.800000000000004
+Matematika,Financial mathematics,Metodologi penelitian panduan lengkap penelitian dengan mudah,4,657,0.0060882800608828,1.0,32.85
+Matematika,Metodologi penelitian panduan lengkap penelitian dengan mudah,Financial mathematics,4,657,0.0060882800608828,0.2,32.85
+Matematika,Kalkulus jilid 2 | Matematika diskrit dan aplikasinya pada komputer,Aljabar Linear Elementer,3,657,0.0045662100456621,1.0,29.863636363636367
+Matematika,Metode penelitian pendidikan,Psikologi pendidikan,3,657,0.0045662100456621,0.6,23.188235294117646
+Matematika,Psikologi pendidikan,Metode penelitian pendidikan,3,657,0.0045662100456621,0.1764705882352941,23.188235294117646
+Matematika,Pengantar pendidikan,MATEMATIKA DASAR PERGURUAN TINGGI,3,657,0.0045662100456621,0.27272727272727276,22.397727272727277
+Matematika,MATEMATIKA DASAR PERGURUAN TINGGI,Pengantar pendidikan,3,657,0.0045662100456621,0.375,22.397727272727273
+Matematika,Logika matematika,Dasar-Dasar Statistika,4,657,0.0060882800608828,0.36363636363636365,19.90909090909091
+Matematika,Dasar-Dasar Statistika,Logika matematika,4,657,0.0060882800608828,0.3333333333333333,19.90909090909091
+Matematika,KALKULUS DAN GEOMETRI ANALITIS ED.5 JIL 2 | Pengantar statistika matematis,Trigonometri dasar,3,657,0.0045662100456621,1.0,18.25
+Matematika,KALKULUS DAN GEOMETRI ANALITIS ED.5 JIL 2 | Trigonometri dasar,Pengantar statistika matematis,3,657,0.0045662100456621,1.0,17.289473684210527
+Matematika,Psikologi pendidikan dengan pendekatan baru,Psikologi pendidikan,4,657,0.0060882800608828,0.4444444444444444,17.176470588235293
+Matematika,Psikologi pendidikan,Psikologi pendidikan dengan pendekatan baru,4,657,0.0060882800608828,0.23529411764705882,17.176470588235293
+Matematika,Kalkulus,Matematika diskrit dan aplikasinya pada komputer,3,657,0.0045662100456621,0.375,16.425
+Matematika,Kalkulus jilid 2,Matematika diskrit dan aplikasinya pada komputer,3,657,0.0045662100456621,0.375,16.425
+Matematika,Matematika diskrit dan aplikasinya pada komputer,Kalkulus,3,657,0.0045662100456621,0.2,16.425
+Matematika,Matematika diskrit dan aplikasinya pada komputer,Kalkulus jilid 2,3,657,0.0045662100456621,0.2,16.425
+Matematika,Aljabar Linear Elementer | Pengantar statistika matematis,Trigonometri dasar,6,657,0.0091324200913242,0.8571428571428572,15.642857142857144
+Matematika,Trigonometri dasar,Aljabar Linear Elementer | Pengantar statistika matematis,6,657,0.0091324200913242,0.16666666666666666,15.642857142857142
+Matematika,Aljabar Linear Elementer | Trigonometri dasar,Pengantar statistika matematis,6,657,0.0091324200913242,0.8571428571428572,14.819548872180453
+Matematika,Pengantar statistika matematis,Aljabar Linear Elementer | Trigonometri dasar,6,657,0.0091324200913242,0.15789473684210528,14.819548872180453
+Matematika,Matematika diskrit revisi ketujuh | Pengantar statistika matematis,Trigonometri dasar,9,657,0.0136986301369863,0.7500000000000001,13.687500000000004
+Matematika,Trigonometri dasar,Matematika diskrit revisi ketujuh | Pengantar statistika matematis,9,657,0.0136986301369863,0.25,13.6875
+Matematika,Matematika diskrit revisi ketujuh | Trigonometri dasar,Pengantar statistika matematis,9,657,0.0136986301369863,0.7500000000000001,12.967105263157897
+Matematika,Pengantar statistika matematis,Matematika diskrit revisi ketujuh | Trigonometri dasar,9,657,0.0136986301369863,0.2368421052631579,12.967105263157896
+Matematika,Kalkulus jilid 2,Aljabar Linear Elementer,3,657,0.0045662100456621,0.375,11.198863636363637
+Matematika,Matematika keuangan,Metodologi penelitian panduan lengkap penelitian dengan mudah,5,657,0.0076103500761035,0.33333333333333337,10.950000000000001
+Matematika,Metodologi penelitian panduan lengkap penelitian dengan mudah,Matematika keuangan,5,657,0.0076103500761035,0.25,10.950000000000001
+Matematika,Pengantar statistika matematis,Trigonometri dasar,22,657,0.0334855403348554,0.5789473684210527,10.565789473684212
+Matematika,Trigonometri dasar,Pengantar statistika matematis,22,657,0.0334855403348554,0.611111111111111,10.56578947368421
+Matematika,Belajar dan pembelajaran SAINS,PENGANTAR RISET OPERASI EDISI 3,4,657,0.0060882800608828,1.0,10.107692307692309
+Matematika,KALKULUS DAN GEOMETRI ANALITIS ED.5 JIL 2,Pengantar statistika matematis | Trigonometri dasar,3,657,0.0045662100456621,0.3,8.959090909090909
+Matematika,Pengantar statistika matematis | Trigonometri dasar,Aljabar Linear Elementer,6,657,0.0091324200913242,0.27272727272727276,8.144628099173556
+Matematika,Aljabar Linear Elementer,Pengantar statistika matematis | Trigonometri dasar,6,657,0.0091324200913242,0.27272727272727276,8.144628099173556
+Matematika,Pengantar statistika,Matematika diskrit revisi ketujuh,3,657,0.0045662100456621,0.5,6.98936170212766
+Matematika,Matematika diskrit dan aplikasinya pada komputer,Aljabar Linear Elementer,3,657,0.0045662100456621,0.2,5.9727272727272736
+Matematika,Aljabar Linear Elementer,Trigonometri dasar,7,657,0.0106544901065449,0.3181818181818182,5.806818181818182
+Matematika,Trigonometri dasar,Aljabar Linear Elementer,7,657,0.0106544901065449,0.19444444444444442,5.806818181818182
+Matematika,Pengantar statistika matematis | Trigonometri dasar,Matematika diskrit revisi ketujuh,9,657,0.0136986301369863,0.40909090909090917,5.718568665377178
+Matematika,Matematika diskrit revisi ketujuh,Pengantar statistika matematis | Trigonometri dasar,9,657,0.0136986301369863,0.19148936170212766,5.718568665377176
+Matematika,Aljabar Linear Elementer,Pengantar statistika matematis,7,657,0.0106544901065449,0.3181818181818182,5.501196172248804
+Matematika,Pengantar statistika matematis,Aljabar Linear Elementer,7,657,0.0106544901065449,0.18421052631578946,5.501196172248804
+Matematika,KALKULUS DAN GEOMETRI ANALITIS ED.5 JIL 2,Trigonometri dasar,3,657,0.0045662100456621,0.3,5.4750000000000005
+Matematika,KALKULUS DAN GEOMETRI ANALITIS ED.5 JIL 2,Pengantar statistika matematis,3,657,0.0045662100456621,0.3,5.186842105263158
+Matematika,Trigonometri dasar,Matematika diskrit revisi ketujuh,12,657,0.0182648401826484,0.3333333333333333,4.659574468085107
+Matematika,Matematika diskrit revisi ketujuh,Trigonometri dasar,12,657,0.0182648401826484,0.2553191489361702,4.659574468085106
+Matematika,Pengantar statistika matematis,Matematika diskrit revisi ketujuh,12,657,0.0182648401826484,0.31578947368421056,4.414333706606944
+Matematika,Matematika diskrit revisi ketujuh,Pengantar statistika matematis,12,657,0.0182648401826484,0.2553191489361702,4.414333706606943
+Matematika,Evaluasi hasil belajar matematika,PENGANTAR RISET OPERASI EDISI 3,3,657,0.0045662100456621,0.4285714285714286,4.3318681318681325
+Matematika,Evaluasi dan asesmen pembelajaran,Evaluasi pembelajaran,3,657,0.0045662100456621,0.23076923076923075,4.331868131868132
+Matematika,Matematika diskrit dan aplikasinya pada komputer,Matematika diskrit revisi ketujuh,3,657,0.0045662100456621,0.2,2.795744680851064
+Matematika,Trigonometri,Matematika diskrit revisi ketujuh,3,657,0.0045662100456621,0.1875,2.6210106382978724
+Pendidikan Bahasa,PENGAJARAN WACANA,Analisis wacana kajian teoritis dan praktis ed.2,6,1526,0.003931847968545216,0.857142857142857,145.33333333333331
+Pendidikan Bahasa,Analisis wacana kajian teoritis dan praktis ed.2,PENGAJARAN WACANA,6,1526,0.003931847968545216,0.6666666666666666,145.33333333333331
+Pendidikan Bahasa,"Metode Penelitian | Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",Metode penelitian kualitatif teori dan praktik,5,1526,0.00327653997378768,0.7142857142857141,136.24999999999997
+Pendidikan Bahasa,Metode penelitian kualitatif teori dan praktik,"Metode Penelitian | Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",5,1526,0.00327653997378768,0.6249999999999999,136.24999999999997
+Pendidikan Bahasa,"Metode penelitian kualitatif teori dan praktik | Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",Metode Penelitian,5,1526,0.00327653997378768,0.8333333333333334,127.16666666666669
+Pendidikan Bahasa,Metode Penelitian,"Metode penelitian kualitatif teori dan praktik | Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",5,1526,0.00327653997378768,0.5,127.16666666666669
+Pendidikan Bahasa,Dasar-Dasar Statistika,Pengantar statistika,5,1526,0.00327653997378768,0.6249999999999999,119.21874999999997
+Pendidikan Bahasa,Pengantar statistika,Dasar-Dasar Statistika,5,1526,0.00327653997378768,0.6249999999999999,119.21874999999997
+Pendidikan Bahasa,Paradigma Sosiologi Sastra,Pengantar sosiologi sastra,5,1526,0.00327653997378768,0.6249999999999999,119.21874999999997
+Pendidikan Bahasa,Pengantar sosiologi sastra,Paradigma Sosiologi Sastra,5,1526,0.00327653997378768,0.6249999999999999,119.21874999999997
+Pendidikan Bahasa,"Pengantar kajian sastra | Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",Gadis kretek,6,1526,0.003931847968545216,0.857142857142857,118.90909090909088
+Pendidikan Bahasa,Gadis kretek,"Pengantar kajian sastra | Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",6,1526,0.003931847968545216,0.5454545454545453,118.90909090909086
+Pendidikan Bahasa,Metode Penelitian,Metode penelitian kualitatif teori dan praktik,5,1526,0.00327653997378768,0.5,95.375
+Pendidikan Bahasa,Metode penelitian kualitatif teori dan praktik,Metode Penelitian,5,1526,0.00327653997378768,0.6249999999999999,95.37499999999999
+Pendidikan Bahasa,Gadis kretek | Pengantar kajian sastra,"Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",6,1526,0.003931847968545216,1.0,80.31578947368422
+Pendidikan Bahasa,"Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",Gadis kretek | Pengantar kajian sastra,6,1526,0.003931847968545216,0.3157894736842105,80.31578947368422
+Pendidikan Bahasa,Lintang : perjalanan getir seorang perempuan | Pendidikan karakter dalam sastra indonesia,Pengembangan 18 nilai pendidikan karakter di perguruan tinggi,5,1526,0.00327653997378768,1.0,72.66666666666666
+Pendidikan Bahasa,Pengembangan 18 nilai pendidikan karakter di perguruan tinggi,Lintang : perjalanan getir seorang perempuan | Pendidikan karakter dalam sastra indonesia,5,1526,0.00327653997378768,0.23809523809523803,72.66666666666664
+Pendidikan Bahasa,Gadis kretek,"Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",9,1526,0.005897771952817824,0.8181818181818181,65.71291866028707
+Pendidikan Bahasa,"Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",Gadis kretek,9,1526,0.005897771952817824,0.47368421052631576,65.71291866028707
+Pendidikan Bahasa,"Gadis kretek | Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",Pengantar kajian sastra,6,1526,0.003931847968545216,0.6666666666666666,50.86666666666667
+Pendidikan Bahasa,Pengantar kajian sastra,"Gadis kretek | Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",6,1526,0.003931847968545216,0.3,50.86666666666667
+Pendidikan Bahasa,Lintang : perjalanan getir seorang perempuan,Pengembangan 18 nilai pendidikan karakter di perguruan tinggi,5,1526,0.00327653997378768,0.6249999999999999,45.41666666666666
+Pendidikan Bahasa,Lintang : perjalanan getir seorang perempuan,Pendidikan karakter dalam sastra indonesia | Pengembangan 18 nilai pendidikan karakter di perguruan tinggi,5,1526,0.00327653997378768,0.6249999999999999,45.41666666666666
+Pendidikan Bahasa,Pengembangan 18 nilai pendidikan karakter di perguruan tinggi,Lintang : perjalanan getir seorang perempuan,5,1526,0.00327653997378768,0.23809523809523803,45.41666666666665
+Pendidikan Bahasa,Pendidikan karakter dalam sastra indonesia | Pengembangan 18 nilai pendidikan karakter di perguruan tinggi,Lintang : perjalanan getir seorang perempuan,5,1526,0.00327653997378768,0.23809523809523803,45.41666666666665
+Pendidikan Bahasa,Pengembangan 18 nilai pendidikan karakter di perguruan tinggi,Pendidikan karakter dalam sastra indonesia,21,1526,0.013761467889908258,1.0,44.88235294117647
+Pendidikan Bahasa,Lintang : perjalanan getir seorang perempuan | Pengembangan 18 nilai pendidikan karakter di perguruan tinggi,Pendidikan karakter dalam sastra indonesia,5,1526,0.00327653997378768,1.0,44.88235294117647
+Pendidikan Bahasa,Pendidikan karakter dalam sastra indonesia,Pengembangan 18 nilai pendidikan karakter di perguruan tinggi,21,1526,0.013761467889908258,0.6176470588235294,44.88235294117647
+Pendidikan Bahasa,Pengantar kajian sastra,Gadis kretek,6,1526,0.003931847968545216,0.3,41.61818181818182
+Pendidikan Bahasa,Gadis kretek,Pengantar kajian sastra,6,1526,0.003931847968545216,0.5454545454545453,41.61818181818181
+Pendidikan Bahasa,Metode Penelitian | Metode penelitian kualitatif teori dan praktik,"Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",5,1526,0.00327653997378768,1.0,37.21951219512195
+Pendidikan Bahasa,Teori kesusastraan,Pengantar kajian sastra,5,1526,0.00327653997378768,0.4545454545454545,34.68181818181818
+Pendidikan Bahasa,Pengantar kajian sastra,Teori kesusastraan,5,1526,0.00327653997378768,0.25,34.68181818181818
+Pendidikan Bahasa,Pragmatik kesantunan imperatif bahasa indonesia,PENGAJARAN PRAGMATIK,5,1526,0.00327653997378768,0.4166666666666667,31.79166666666667
+Pendidikan Bahasa,PENGAJARAN PRAGMATIK,Pragmatik kesantunan imperatif bahasa indonesia,5,1526,0.00327653997378768,0.25,31.79166666666667
+Pendidikan Bahasa,Pengantar kajian sastra,"Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",7,1526,0.0045871559633027525,0.3500000000000001,28.110526315789482
+Pendidikan Bahasa,"Teori sastra sepanjang zaman : tokoh, konsep dan aplikasi",Pengantar kajian sastra,7,1526,0.0045871559633027525,0.368421052631579,28.11052631578948
+Pendidikan Bahasa,Lintang : perjalanan getir seorang perempuan,Pendidikan karakter dalam sastra indonesia,5,1526,0.00327653997378768,0.6249999999999999,28.05147058823529
+Pendidikan Bahasa,Metode penelitian kualitatif teori dan praktik,"Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",6,1526,0.003931847968545216,0.7499999999999999,27.91463414634146
+Pendidikan Bahasa,Metode Penelitian,"Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",7,1526,0.0045871559633027525,0.7000000000000002,26.053658536585374
+Pendidikan Bahasa,"Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",Metode Penelitian,7,1526,0.0045871559633027525,0.1707317073170732,26.053658536585374
+Pendidikan Bahasa,Sintaksis : Memahami Satuan Kalimat Perspektif Fungsi,Semantik leksikal,8,1526,0.005242463958060288,0.5,25.433333333333334
+Pendidikan Bahasa,Semantik leksikal,Sintaksis : Memahami Satuan Kalimat Perspektif Fungsi,8,1526,0.005242463958060288,0.26666666666666666,25.433333333333334
+Pendidikan Bahasa,Dasar-dasar ilmu semantik,Folklore melayu : dalam bentuk dan keragamannya,5,1526,0.00327653997378768,0.2941176470588235,21.37254901960784
+Pendidikan Bahasa,Folklore melayu : dalam bentuk dan keragamannya,Dasar-dasar ilmu semantik,5,1526,0.00327653997378768,0.23809523809523803,21.37254901960784
+Pendidikan Bahasa,Rumah untuk Alie,Pengajaran gaya bahasa,5,1526,0.00327653997378768,0.4166666666666667,21.194444444444446
+Pendidikan Bahasa,Pengajaran gaya bahasa,Rumah untuk Alie,5,1526,0.00327653997378768,0.16666666666666663,21.194444444444443
+Pendidikan Bahasa,Strategi belajar mengajar di kelas,Strategi belajar mengajar,6,1526,0.003931847968545216,0.35294117647058815,19.94771241830065
+Pendidikan Bahasa,Strategi belajar mengajar,Strategi belajar mengajar di kelas,6,1526,0.003931847968545216,0.22222222222222218,19.94771241830065
+Pendidikan Bahasa,Strategi & desain pengembangan sistem pembelajaran,STRATEGI PEMBELAJARAN BAHASA,6,1526,0.003931847968545216,0.4615384615384614,18.05917159763313
+Pendidikan Bahasa,STRATEGI PEMBELAJARAN BAHASA,Strategi & desain pengembangan sistem pembelajaran,6,1526,0.003931847968545216,0.15384615384615383,18.05917159763313
+Pendidikan Bahasa,Metodologi Penelitian Kualitatif Edisi Revisi,"Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",5,1526,0.00327653997378768,0.4166666666666667,15.508130081300814
+Pendidikan Bahasa,Morfologi,Morfologi bahasa indonesia pendekatan proses,6,1526,0.003931847968545216,0.3157894736842105,15.05921052631579
+Pendidikan Bahasa,Morfologi bahasa indonesia pendekatan proses,Morfologi,6,1526,0.003931847968545216,0.18749999999999997,15.059210526315788
+Pendidikan Bahasa,PENGAJARAN PRAGMATIK,Pragmatik,7,1526,0.0045871559633027525,0.3500000000000001,13.694871794871798
+Pendidikan Bahasa,Pragmatik,PENGAJARAN PRAGMATIK,7,1526,0.0045871559633027525,0.1794871794871795,13.694871794871796
+Pendidikan Bahasa,PENGANTAR SEMANTIK BAHASA INDONESIA,Semantik leksikal,5,1526,0.00327653997378768,0.2631578947368421,13.3859649122807
+Pendidikan Bahasa,Semantik leksikal,PENGANTAR SEMANTIK BAHASA INDONESIA,5,1526,0.00327653997378768,0.16666666666666663,13.385964912280699
+Pendidikan Bahasa,"Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",Metodologi penelitian kualitatif membantu peneliti dan mahasiswa,7,1526,0.0045871559633027525,0.1707317073170732,10.421463414634148
+Pendidikan Bahasa,Metodologi penelitian kualitatif membantu peneliti dan mahasiswa,"Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",7,1526,0.0045871559633027525,0.28,10.421463414634147
+Pendidikan Bahasa,Linguistik umum,Semantik leksikal,5,1526,0.00327653997378768,0.19230769230769226,9.78205128205128
+Pendidikan Bahasa,Semantik leksikal,Linguistik umum,5,1526,0.00327653997378768,0.16666666666666663,9.78205128205128
+Pendidikan Bahasa,Pengantar kajian sastra,"Sastra kita, kritik, dan lokalitas",5,1526,0.00327653997378768,0.25,9.083333333333332
+Pendidikan Bahasa,MENULIS,Media pembelajaran,6,1526,0.003931847968545216,0.27272727272727265,8.85493230174081
+Pendidikan Bahasa,Metode penelitian pendidikan,Penelitian pendidikan,7,1526,0.0045871559633027525,0.15555555555555559,8.47777777777778
+Pendidikan Bahasa,Penelitian pendidikan,Metode penelitian pendidikan,7,1526,0.0045871559633027525,0.25,8.477777777777778
+Pendidikan Bahasa,Metodologi penelitian kualitatif membantu peneliti dan mahasiswa,Metodologi penelitian kualitatif,11,1526,0.007208387942332897,0.44,7.899294117647059
+Pendidikan Bahasa,Penelitian pendidikan,Media pembelajaran,5,1526,0.00327653997378768,0.17857142857142852,5.79787234042553
+Pendidikan Bahasa,Metodologi penelitian sastra,"Metode Penelitian Kuantitatif, Kualitatif dan R&D",5,1526,0.00327653997378768,0.17857142857142852,5.449999999999998
+Pendidikan Bahasa,"Metode Penelitian Kuantitatif, Kualitatif dan R&D",Metodologi penelitian kualitatif,9,1526,0.005897771952817824,0.17999999999999997,3.231529411764705
+Pendidikan Bahasa,"Metode penelitian kuantitatif dan kualitatif : teori, penerapan dan riset nyata",Metodologi penelitian kualitatif,7,1526,0.0045871559633027525,0.1707317073170732,3.0651362984218085
+Pendidikan Bahasa,Pragmatik,Metodologi penelitian kualitatif,6,1526,0.003931847968545216,0.15384615384615383,2.761990950226244
+Pendidikan Bahasa Inggris,Media pembelajaran,"Mendesain model pembelajaran inovatif, progresif, dan kontekstual",4,338,0.011834319526627219,1.0,84.5
+Pendidikan Bahasa Inggris,"Mendesain model pembelajaran inovatif, progresif, dan kontekstual",Media pembelajaran,4,338,0.011834319526627219,1.0,84.5
+Pendidikan Bahasa Inggris,LINGUISTIK,Bahasa indonesia untuk perguruan tinggi,3,338,0.008875739644970414,1.0,67.60000000000001
+Pendidikan Bahasa Inggris,Bahasa indonesia untuk perguruan tinggi,LINGUISTIK,3,338,0.008875739644970414,0.6000000000000001,67.60000000000001
+Pendidikan Bahasa Inggris,Tanah para bandit,Rindu,3,338,0.008875739644970414,0.75,63.375
+Pendidikan Bahasa Inggris,Rindu,Tanah para bandit,3,338,0.008875739644970414,0.75,63.375
+Pendidikan Bahasa Inggris,Among the living and the dead,A fierce heart,3,338,0.008875739644970414,0.6000000000000001,40.56000000000001
+Pendidikan Bahasa Inggris,A fierce heart,Among the living and the dead,3,338,0.008875739644970414,0.6000000000000001,40.56000000000001
+Pendidikan Biologi,TEORI DAN PRATIK PENELITIAN KUANTITATIF KUALITATIF,TEKNIK PENYUSUNAN INSTRUMEN PENELITIAN,4,206,0.019417475728155338,1.0,51.50000000000001
+Pendidikan Biologi,TEKNIK PENYUSUNAN INSTRUMEN PENELITIAN,TEORI DAN PRATIK PENELITIAN KUANTITATIF KUALITATIF,4,206,0.019417475728155338,1.0,51.50000000000001
+Pendidikan Biologi,Menciptakan pengalaman belajar sesuai prinsip pembelajaran mendalam,Pembelajaran mendalam : pemahaman praktis dan implementasi di sekolah,3,206,0.014563106796116505,1.0,25.750000000000004
+Pendidikan Biologi,Pembelajaran mendalam : pemahaman praktis dan implementasi di sekolah,Menciptakan pengalaman belajar sesuai prinsip pembelajaran mendalam,3,206,0.014563106796116505,0.37500000000000006,25.750000000000004
+Pendidikan Biologi,Metodologi penelitian kuantitatif,Metode penelitian kuantitatif,5,206,0.024271844660194174,1.0,20.6
+Pendidikan Biologi,Metode penelitian kuantitatif,Metodologi penelitian kuantitatif,5,206,0.024271844660194174,0.5,20.6
+Pendidikan Kimia,Konsep dasar kimia analitik,Pengantar kimia analitik modern : metode dan aplikasi,3,207,0.014492753623188406,0.4285714285714286,11.089285714285715
+Pendidikan Kimia,Pengantar kimia analitik modern : metode dan aplikasi,Konsep dasar kimia analitik,3,207,0.014492753623188406,0.375,11.089285714285715
+Pendidikan Kimia,Kimia dasar 1,Kimia anorganik struktur dan ikatan,4,207,0.01932367149758454,0.28571428571428575,7.392857142857144
+Pendidikan Kimia,Kimia anorganik struktur dan ikatan,Kimia dasar 1,4,207,0.01932367149758454,0.5,7.392857142857143
+Pendidikan Kimia,Teknik laboratorium kimia,Kimia analitik dasar dengan strategi problem solving dan open ended experiment,4,207,0.01932367149758454,0.4,6.9
+Pendidikan Kimia,Kimia analitik dasar dengan strategi problem solving dan open ended experiment,Teknik laboratorium kimia,4,207,0.01932367149758454,0.3333333333333333,6.8999999999999995
+Pendidikan Kimia,Pengantar kimia analitik modern : metode dan aplikasi,Kimia dasar konsep-konsep inti,5,207,0.024154589371980676,0.625,3.4046052631578947
+Pendidikan Kimia,Kimia Organik,Kimia dasar konsep-konsep inti,3,207,0.014492753623188406,0.6000000000000001,3.268421052631579
+Pendidikan Kimia,Kimia anorganik struktur dan ikatan,Kimia dasar konsep-konsep inti,4,207,0.01932367149758454,0.5,2.7236842105263155
+Pendidikan Kimia,Kimia dasar konsep-konsep inti jilid 2,Kimia dasar konsep-konsep inti,3,207,0.014492753623188406,0.4285714285714286,2.3345864661654137
+Sejarah,BUKU BRILIAN BAHASA INGGRIS,Ragam Bahasa Inggris,3,55,0.05454545454545454,1.0,18.333333333333336
+Sejarah,Ragam Bahasa Inggris,BUKU BRILIAN BAHASA INGGRIS,3,55,0.05454545454545454,1.0,18.333333333333336
+Sejarah,Cara mudah kuasai grammar,English Skills Booster Grammar Tenses Vocabulary Conversation : Modul Komplet Untuk Latihan Autodidak Bahasa Inggris,4,55,0.07272727272727272,1.0,13.75
+Sejarah,English Skills Booster Grammar Tenses Vocabulary Conversation : Modul Komplet Untuk Latihan Autodidak Bahasa Inggris,Cara mudah kuasai grammar,4,55,0.07272727272727272,1.0,13.75
+Sosiologi,Metodologi penelitian kualitatif membantu peneliti dan mahasiswa,Metodologi Penelitian Sosial,3,333,0.009009009009009009,0.33333333333333337,13.875000000000002
+Sosiologi,Metodologi Penelitian Sosial,Metodologi penelitian kualitatif membantu peneliti dan mahasiswa,3,333,0.009009009009009009,0.375,13.875
+Sosiologi,Metode penelitian kualitatif,Metodologi penelitian kualitatif,3,333,0.009009009009009009,0.19999999999999998,2.6639999999999997

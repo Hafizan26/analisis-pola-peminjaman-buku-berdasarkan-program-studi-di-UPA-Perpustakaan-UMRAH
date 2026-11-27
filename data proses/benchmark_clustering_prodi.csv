@@ -1,0 +1,6 @@
+model,silhouette,davies_bouldin,calinski_harabasz,min_cluster_size,distribusi_klaster
+K-Means (4 Fitur log1p) [Model Final],0.3922,0.7659,32.25,3,"[10, 10, 5, 3]"
+K-Means (6 Fitur Mentah) [Baseline],0.3323,0.8137,33.27,3,"[12, 9, 4, 3]"
+Agglomerative (Ward) [4 Fitur log1p],0.3936,0.7864,30.75,3,"[12, 7, 6, 3]"
+Bisecting K-Means [4 Fitur log1p],0.3539,0.846,26.79,5,"[10, 7, 6, 5]"
+Gaussian Mixture (GMM) [4 Fitur log1p],0.4079,0.7737,31.75,3,"[12, 8, 5, 3]"

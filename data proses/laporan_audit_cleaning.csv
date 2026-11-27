@@ -1,0 +1,23 @@
+﻿tahap,metrik,nilai,catatan
+1_Muat_Data,baris_mentah,22016,Peminjaman-pengembalian pricavy.xlsx
+1_Muat_Data,missing_value_mentah,0,Total sel NaN pada data mentah
+2_Filter_Jurusan,baris_tidak_diketahui_dibuang,2676,Kode NIM tidak terpetakan ke program studi aktif
+2_Filter_Jurusan,baris_label_jurusan_distandardisasi,1234,Termasuk ELOKTRO->Elektro (11 baris) & penyelarasan kapitalisasi ALL-CAPS
+3_Mapping_Fakultas,duplikasi_referensi_prodi,Ilmu Pemerintahan,"Ilmu Pemerintahan dipetakan ke FISIP (entri XX0501), mengabaikan duplikat XX0602"
+3_Mapping_Fakultas,jumlah_prodi_unik,28,Seluruh prodi terpetakan
+3_Mapping_Fakultas,jumlah_fakultas_unik,6,"FEBM, FIKP, FISIP, FKIP, FTTK, KEDOKTERAN"
+4_Kode_Buku,transaksi_kode_alfanumerik_dipertahankan,1713,Sebelumnya terbuang pada pembersihan manual
+4_Kode_Buku,kode_buku_unik_setelah_cleaning,6835,Dari 6974 kode mentah
+4_Privasi_PII,pii_tidak_teranonim,0,Seluruh Nama cocok ^NM\d+$ dan NIM cocok ^NIM\d+$
+5_Tanggal_Duplikasi,tanggal_tidak_valid,0,Format ISO YYYY-MM-DD
+5_Tanggal_Duplikasi,duplikasi_transaksi_dihapus,2,"Kunci (NIM, Kode Buku, Tanggal Peminjaman), mempertahankan tanggal kembali terbaru"
+6_Normalisasi_Judul,judul_unik_sebelum,3335,Sebelum normalisasi teks
+6_Normalisasi_Judul,judul_unik_sesudah,3123,212 variasi kapitalisasi/tanda baca/typo disatukan
+6_Normalisasi_Judul,baris_judul_diseragamkan,2215,Termasuk 4 judul non-string dan 169 baris kontrol/spasi ganda
+7_Durasi_Outlier,durasi_negatif,0,0 pada data aktual; guard defensif aktif
+7_Durasi_Outlier,durasi_nol_hari,13,Pengembalian di hari yang sama (sah)
+7_Durasi_Outlier,outlier_durasi_diwinsorize,7,Durasi > 30 hari (maks 365 hari) di-cap ke 30 hari
+7_Durasi_Outlier,rata_durasi_asli_hari,7.2496,Sebelum winsorization
+7_Durasi_Outlier,rata_durasi_bersih_hari,7.1708,Sesudah winsorization
+8_Hasil_Akhir,baris_siap_mining,19338,data siap pakai/data siap mining.xlsx
+8_Hasil_Akhir,mahasiswa_unik,2830,Identitas tetap teranonim (NM/NIM)

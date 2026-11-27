@@ -1,0 +1,5 @@
+﻿klaster,urutan,label,jumlah_mahasiswa,persentase_mahasiswa,rata_total_peminjaman,rata_kunjungan,rata_buku_per_kunjungan,rata_rasio_judul_unik,rata_durasi
+0,1,Segmen 1: Peminjam Intensif / Berulang,1113,39.33,12.68,7.99,1.61,0.636,7.14
+3,2,Segmen 2: Peminjam Multi-Buku Sesi,676,23.89,4.47,2.17,2.19,0.9639,7.06
+2,3,Segmen 3: Peminjam Durasi Panjang,57,2.01,2.54,1.54,1.57,0.9738,11.73
+1,4,Segmen 4: Peminjam Reguler / Insidental,984,34.77,2.09,1.88,1.08,0.9889,7.05
