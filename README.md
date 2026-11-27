@@ -127,9 +127,3 @@ atau:
 ```bash
 streamlit run skrip/4_dashboard.py
 ```
-
-### 4. Menghasilkan Ulang Laporan Akhir (PDF & Word)
-```bash
-python laporan/build_final_report.py
-```
-*Hasil dokumen tersimpan di folder `laporan/` dengan format nama resmi `FinPD_2401020104.pdf` dan `FinPD_2401020104.docx`.*
